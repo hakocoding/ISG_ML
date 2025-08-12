@@ -1,0 +1,24 @@
+[PROMOTE] sabit monitör | type=yangin | docs=1 | conf=0.810
+[PROMOTE] acil çıkış kapısı işaretlemesi | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] bulunması gereken tesisat | type=acil_durum | docs=1 | conf=0.800
+[PROMOTE] tesisatlarda işletme basıncı görünecek | type=acil_durum | docs=1 | conf=0.780
+[PROMOTE] arızayı bildiren sistem | type=acil_durum | docs=1 | conf=0.780
+[PROMOTE] havalandırma dumandan arındırma bacası | type=yangin | docs=1 | conf=0.780
+[PROMOTE] adet manometre | type=acil_durum | docs=1 | conf=0.780
+[PROMOTE] edilemez duvarlardan uzaklıkta | type=acil_durum | docs=1 | conf=0.780
+[PROMOTE] armatürler tesisat antigron | type=acil_durum | docs=1 | conf=0.780
+[PROMOTE] arasında yeterli mesafe | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] rölesi artık akım anahtarı | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] yardım malzeme ekipmanı | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] duman kontrol sistemleri | type=yangin | docs=1 | conf=0.750
+[PROMOTE] dışardan hava emişine algılayıcı | type=yangin | docs=1 | conf=0.750
+[PROMOTE] yerüstü hat kesme vanaları | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] sistemde çek valf | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] ikmal istasyonlarındaki tanklar yeraltında | type=yangin | docs=1 | conf=0.750
+[PROMOTE] ekipmanında acil durdurma sistemi | type=acil_durum | docs=1 | conf=0.650
+[PROMOTE] düşmeyi önleyici sistem | type=acil_durum | docs=1 | conf=0.650
+[PROMOTE] acil aydınlatma sistemi | type=acil_durum | docs=1 | conf=0.650
+[PROMOTE] talimatlar ekipmanıyla beraber | type=acil_durum | docs=1 | conf=0.750
+[PROMOTE] eden düşmeyi önleyici sistem | type=acil_durum | docs=1 | conf=0.650
+[PROMOTE] bağlı acil aydınlatma sistemi | type=acil_durum | docs=1 | conf=0.650
+[PROMOTE] iskele | type=iskele | docs=1 | conf=0.750

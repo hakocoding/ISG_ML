@@ -1,0 +1,392 @@
+match_thresholds:
+  factor_min: 0.55      # 0.58 yerine
+  normative_min: 0.8 
+
+normative:
+  obligation:   
+    - uygun olmalıdır
+    - sağlanır
+    - bulundurulur
+    - tesis edilir
+    - yapılır
+    - takılır
+    - konulur
+    - düzenlenir
+    - uygulanır
+  prohibition:
+    - yasaktır
+    - yapılmaz
+    - bulundurulmaz
+    - kullanılamaz
+    - edilemez
+    - men edilir
+  periodicity:
+    - periyodik
+    - günlük
+    - haftalık
+    - aylık
+    - yıllık
+    - muayene
+    - kontrol
+    - test
+    - kalibrasyon
+    - denetim
+  measurement_units:
+    - m
+    - mm
+    - cm
+    - kg
+    - bar
+    - kpa
+    - kV
+    - Hz
+    - dB
+    - lux
+    - ppm
+    - mg/m3
+  exclude_sections:
+    - TANIMLAR
+    - KAYNAKLAR
+    - EK-
+    - EK–
+    - REFERANSLAR
+    - GİRİŞ
+    - AMAÇ
+    - KAPSAM DIŞI
+    - GENEL BİLGİ
+    - İLGİLİ MEVZUAT
+
+risk_keywords:
+  deadly:
+    - ölüm
+    - hayati tehlike
+    - patlama
+    - patlayıcı
+    - yanıcı
+    - zehirlenme
+    - asbest
+    - yüksek gerilim
+    - oksijen yetersizliği
+
+candidate_verbs:
+  - bulunur
+  - bulundurulur
+  - sağlanır
+  - tesis edilir
+  - yapılır
+  - konulur
+  - takılır
+  - bağlanır
+  - yerleştirilir
+  - etiketlenir
+  - korunur
+  - ölçülür
+  - kontrol edilir
+  - test edilir
+  - kalibre edilir
+  - belgelendirilir
+  - yasaktır
+  - uygun olmalıdır
+
+candidate_stopwords:
+  - ve
+  - veya
+  - ile
+  - için
+  - göre
+  - kadar
+  - en
+  - çok
+  - az
+  - bir
+  - iki
+  - üç
+  - her
+  - aynı
+  - uygun
+  - yeterli
+  - ilgili
+  - ekipman
+  - sistemi
+  - tesisatı
+  - donanımı
+
+candidate_ban:
+  - arasında
+  - edilemez
+  - her zaman
+  - bulunması gereken
+  - mesafe
+  - nokta
+  - prosedür
+  - düzenleme
+  - yeraltında
+  - yerüstü
+
+# Alan sözlüğü — kanonik varlık isimleri
+domain_entities:
+  # Yangın
+  - yangın tüpü
+  - yangın dolabı
+  - yangın pompası
+  - hidrant
+  - sprinkler
+  - yangın alarm paneli
+  - duman dedektörü
+  - ısı dedektörü
+  - yangın kapısı
+  - acil çıkış kapısı işaretlemesi
+  - acil çıkış yönlendirme levhası
+  - acil durum aydınlatma armatürü
+  - sabit monitör
+  - itfaiye su verme bağlantısı
+  - basınçlandırma fanı dış hava emiş algılayıcısı
+  - asansör kuyusu havalandırma bacası
+  - yangın battaniyesi
+  # Acil durum / İşaretleme
+  - alarm ve uyarı sistemi
+  - uyarı levhaları ve işaretleme
+  - toplanma noktası levhası
+  - anons sistemi
+  - acil durum planı
+  - acil durum ekipleri
+  - ilk yardım dolabı
+  - sedye
+  # Hijyen / Tesisler / KKD
+  - el yıkama lavabosu
+  - sabunluk
+  - kağıt havlu dispenseri
+  - tuvalet
+  - duş kabini
+  - soyunma dolabı
+  - göz duşu
+  - acil duş
+  - baret
+  - gözlük
+  - kulaklık
+  - eldiven
+  - emniyet kemeri
+  # Kimyasal
+  - kimyasal dolabı
+  - sızıntı kiti
+  - solvent bidonu
+  - güvenlik bilgi formu
+  - havalandırma kabini
+  - gaz dedektörü
+  - asbest numune analizi
+  - asbest ölçümü
+  # Elektrik
+  - elektrik panosu
+  - tali pano
+  - kaçak akım rölesi
+  - topraklama barası
+  - topraklama iletkeni
+  - kablo kanalı
+  - kablo rakoru
+  - priz
+  - uzatma kablosu
+  - parafudr
+  - otomatik sigorta
+  - termik manyetik şalter
+  - aydınlatma armatürü
+  - acil aydınlatma armatürü
+  - jeneratör
+  - ups
+  - baralama etiketi
+  # Makine Güvenliği
+  - acil durdurma butonu
+  - iki el kumanda
+  - ışık perdesi
+  - hareketli koruyucu
+  - sabit koruyucu
+  - kilitlemeli koruyucu
+  - sensör
+  - pres koruyucusu
+  # Kaldırma / İstif
+  - forklift
+  - transpalet
+  - vinç
+  - gezer köprülü vinç
+  - sapan
+  - kanca
+  - zincir
+  - kaldırma aparatı
+  # Basınçlı Kaplar
+  - kompresör
+  - hava tankı
+  - emniyet ventili
+  - manometre
+  - kondens tahliyesi
+  - kurutucu
+  # İskele / Merdiven / Yüksekte Çalışma
+  - iskele
+  - merdiven
+  - korkuluk
+  - ara korkuluk
+  - topuk levhası
+  - yaşam hattı
+  - güvenlik ağı
+  # Depolama / LOTO
+  - raf sistemi
+  - palet
+  - varil
+  - ibc tank
+  - loto kilidi
+  - loto etiketi
+  - kullanım talimatı
+  - kaçış merdiveni
+  - yangın güvenlik holü
+  - yönlendirme levhası
+  - acil durum telefonı
+  - ilkyardım odası
+  - ilkyardım çantası
+  - göz duşu istasyonu
+  - exproof armatür
+  - exproof priz
+  - basınç düşürücü vana
+  - çek valf
+  - hat kesme vanası
+  - sprink başlığı
+  - yangın dolabı hortumu
+  - nozül
+  - forklift şarj alanı
+  - batarya şarj istasyonu
+  - raf etiketi
+  - bariyer
+  - korkuluk
+  - ara korkuluk
+  - topuk levhası
+  - iskele platformu
+  - engelli tahliye sandalyesi
+
+type_keywords:
+  yangin:
+    - yangın
+    - hidrant
+    - sprinkler
+    - yangın dolabı
+    - duman
+    - alarm
+    - itfaiye
+    - kapısı
+  acil_durum:
+    - acil
+    - tahliye
+    - uyarı
+    - işaret
+    - levha
+    - toplanma
+    - ilk yardım
+    - anons
+  hijyen:
+    - duş
+    - lavabo
+    - tuvalet
+    - sabun
+    - temizlik
+    - havlu
+    - soyunma
+    - hijyen
+  kimyasal:
+    - kimyasal
+    - gbf
+    - msds
+    - solvent
+    - sızıntı
+    - asbest
+  elektrik:
+    - pano
+    - kaçak akım
+    - topraklama
+    - sigorta
+    - parafudr
+    - aydınlatma
+    - jeneratör
+    - ups
+  makine:
+    - koruyucu
+    - acil durdurma
+    - ışık perdesi
+    - tehlikeli bölge
+    - sensör
+    - pres
+  kaldirma:
+    - vinç
+    - forklift
+    - sapan
+    - kanca
+    - zincir
+    - kaldırma
+  basinc_kap:
+    - kompresör
+    - hava tankı
+    - emniyet ventili
+    - manometre
+    - kazan
+  iskele:
+    - iskele
+    - merdiven
+    - korkuluk
+    - yaşam hattı
+    - platform
+  kkd:
+    - baret
+    - gözlük
+    - kulaklık
+    - maske
+    - eldiven
+    - emniyet kemeri
+  depo:
+    - raf
+    - palet
+    - varil
+    - ibc
+    - depo
+    - stok
+
+# Durum kuralları (heuristik yolu için)
+durum_rules:
+  - if_any_of: ["yok", "bulunmuyor", "bulunmaz", "tespit edilemedi"]
+    propose: ["yok"]
+  - if_any_of: ["periyodik", "test", "kontrol", "muayene", "kalibrasyon"]
+    propose: ["periyodik_kontrol_yok"]
+  - if_any_of: ["uygun değil", "standart dışı", "standarta uygun değil", "şarta uygun değil"]
+    propose: ["standard_uygunsuz"]
+  - if_any_of: ["yanlış yerde", "erişilemez", "görünür değil", "uygunsuz konum", "kapalı", "engellenmiş"]
+    propose: ["uygunsuz_konum"]
+  - if_any_of: ["yetersiz", "eksik sayıda", "sayısı az"]
+    propose: ["yetersiz_sayi"]
+
+# Otomatik terfi ayarları
+autopromo:
+  min_confidence: 0.80
+  min_doc_count: 2
+  max_new_per_run: 30
+  whitelist_min_confidence: 0.72
+  whitelist_min_doc_count: 1
+
+# Whitelist — tek belgede bile çıksa eşiği düşük tut
+promotion_whitelist:
+  - manometre
+  - kaçak akım rölesi
+  - acil durdurma butonu
+  - ışık perdesi
+  - emniyet ventili
+  - göz duşu
+  - acil aydınlatma armatürü
+  - forklift
+  - vinç
+  - iskele
+  - yaşam hattı
+  - güvenlik ağı
+  - kimyasal dolabı
+  - sızıntı kiti
+
+# Kötü/ham kalıpları temiz isimlere eşle
+promotion_aliases:
+  "adet manometre": "manometre"
+  "arızayı bildiren sistem": "havalandırma arıza alarmı"
+  "bağlı acil aydınlatma sistemi": "acil aydınlatma armatürü"
+  "talimatlar ekipmanıyla beraber": "kullanım talimatı"
+  "yerüstü hat kesme vanaları": "hat kesme vanası"
+  "dışardan hava emişine algılayıcı": "dış hava emiş algılayıcısı"

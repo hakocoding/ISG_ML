@@ -1,0 +1,21 @@
+fire:
+  Yangın tüpü:
+    allowed_standards:
+      - "\\bEN\\s*3(\\-\\d+)?\\b"
+      - "\\bTS\\s*EN\\s*3(\\-\\d+)?\\b"
+  Yangın dolabı:
+    allowed_standards:
+      - "\\bEN\\s*671\\-1\\b"
+      - "\\bTS\\s*EN\\s*671\\-1\\b"
+  Sprinkler:
+    allowed_standards:
+      - "\\bEN\\s*12845\\b"
+      - "\\bTS\\s*EN\\s*12845\\b"
+  Yangın algılama:
+    allowed_standards:
+      - "\\bEN\\s*54\\-\\d+\\b"
+      - "\\bTS\\s*EN\\s*54\\-\\d+\\b"
+  Acil aydınlatma:
+    allowed_standards:
+      - "\\bEN\\s*1838\\b"
+      - "\\bTS\\s*EN\\s*1838\\b"

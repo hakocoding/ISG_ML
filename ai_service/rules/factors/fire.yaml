@@ -1,0 +1,38 @@
+family: fire
+factors:
+  - name: "Yangın tüpü"
+    aliases: ["yangın söndürücü","yangın söndürme cihazı","portatif söndürücü","taşınabilir söndürücü","yangın söndürme tüpü"]
+    anchors:
+      must_any:
+        - regex: "(yangın\\s+(söndürü(cü|me)\\w*|tüp(ü|leri)?))"
+      should_any:
+        - "EN 3"         # yalnızca yardımcı sinyal; tek başına yetmez
+        - regex: "EN\\s*3(\\-\\d+)?"
+    disallow_any: ["mekanik titreşim","titreşim","A(8)","rms"]
+
+  - name: "Yangın dolabı"
+    aliases: ["yangın dolabı","yangın hortum dolabı","yangın dolapları"]
+    anchors:
+      must_any: ["yangın dolabı","yangın hortum"]
+      should_any:
+        - "EN 671-1"
+        - regex: "EN\\s*671\\-1"
+
+  - name: "Sprinkler"
+    aliases: ["sprinkler","yağmurlama sistemi","otomatik sprinkler"]
+    anchors:
+      must_any: ["sprinkler","yağmurlama"]
+      should_any: ["EN 12845","TS EN 12845"]
+
+  - name: "Yangın algılama"
+    aliases: ["yangın algılama","yangın ihbar","duman algılama","yangın dedektörü"]
+    anchors:
+      must_any: ["yangın algılama","yangın ihbar","duman algılama","dedektör"]
+      should_any:
+        - regex: "EN\\s*54\\-\\d+"
+
+  - name: "Acil aydınlatma"
+    aliases: ["acil aydınlatma","acil yönlendirme","exit armatürü","kaçış yönlendirme"]
+    anchors:
+      must_any: ["acil aydınlatma","acil yönlendirme","exit","kaçış yönlendirme"]
+      should_any: ["EN 1838","TS EN 1838"]

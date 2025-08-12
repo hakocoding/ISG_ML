@@ -1,0 +1,18 @@
+standard_uygunsuz:
+  risk_likelihood: 3
+  risk_severity: 5
+  suggestion: "{factor} için {codes} uygunluk/etiket kontrolü yapılmalı; uygun olmayanlar uygun tip/kapasitede cihazla değiştirilmeli."
+  guard_requires_standard: true
+
+yok:
+  risk_likelihood: 4
+  risk_severity: 5
+  suggestion: "{factor} bulundurulmalı; yerleşim, kapasite ve periyodik kontroller {codes} ve ilgili mevzuata uygun olmalı."
+  default_codes_by_family:
+    fire: "ilgili TS/EN standartları"
+
+standard_zorunlu:
+  risk_likelihood: 2
+  risk_severity: 4
+  suggestion: "{factor} için {codes} gereklilikleri sağlanmalı."
+  guard_requires_standard: true

@@ -1,0 +1,921 @@
+types:
+- id: yangin
+  name: Yangın
+  factors:
+  - id: yangin_tupu
+    name: Yangın tüpü
+    synonyms:
+    - yangın tüpü
+    - yangın söndürücü
+    - portatif söndürme cihazı
+    - TS EN 3
+    - söndürücü
+    base_risk:
+      severity: 4
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Yangın tüpü yok
+      suggest: Uygun kapasite/sınıfta taşınabilir yangın söndürücüler temin edilip
+        görünür ve erişilebilir konumlandırılmalı; yerleri işaretlenmelidir.
+    - id: yetersiz_sayi
+      title: Yangın tüpü sayısı yetersiz
+      suggest: Alan ve risk sınıfına göre yeterli sayıda söndürücü bulundurulmalı;
+        ihtiyaç analizi yapılıp eksikler giderilmelidir.
+    - id: periyodik_kontrol_yok
+      title: Yangın tüpü periyodik kontrolü yok
+      suggest: Periyodik kontrol/bakım-dolum planı oluşturulmalı; etiket ve kayıtlar
+        güncel tutulmalıdır.
+    - id: standard_uygunsuz
+      title: Yangın tüpü standarda uygun değil
+      suggest: Cihazların ilgili standarda uygunluğu doğrulanmalı; uygunsuz olanlar
+        değiştirilmelidir.
+  - id: sabit_monitor
+    name: sabit monitör
+    synonyms:
+    - sabit monitör
+    must_terms:
+    - sabit
+    - monitör
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: sabit monitör yok
+      suggest: sabit monitör kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: sabit monitör periyodik kontrolü yok
+      suggest: sabit monitör için periyodik kontrol/test planı oluşturulmalı ve kayıt
+        altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: sabit monitör standarda/şarta uygun değil
+      suggest: sabit monitör ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: sabit monitör uygunsuz konumda
+      suggest: sabit monitör görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: havalandrma_dumandan_arndrma_bacas
+    name: havalandırma dumandan arındırma bacası
+    synonyms:
+    - havalandırma dumandan arındırma bacası
+    must_terms:
+    - havalandırma
+    - dumandan
+    - arındırma
+    - bacası
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: havalandırma dumandan arındırma bacası yok
+      suggest: havalandırma dumandan arındırma bacası kurulmalı/sağlanmalı ve uygun
+        konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: havalandırma dumandan arındırma bacası periyodik kontrolü yok
+      suggest: havalandırma dumandan arındırma bacası için periyodik kontrol/test
+        planı oluşturulmalı ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: havalandırma dumandan arındırma bacası standarda/şarta uygun değil
+      suggest: havalandırma dumandan arındırma bacası ilgili standart/şartlara uygun
+        hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: havalandırma dumandan arındırma bacası uygunsuz konumda
+      suggest: havalandırma dumandan arındırma bacası görünürlük/erişilebilirlik ve
+        mevzuat gerekliliklerine uygun konumlandırılmalıdır.
+  - id: duman_kontrol_sistemleri
+    name: duman kontrol sistemleri
+    synonyms:
+    - duman kontrol sistemleri
+    must_terms:
+    - duman
+    - kontrol
+    - sistemleri
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: duman kontrol sistemleri yok
+      suggest: duman kontrol sistemleri kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: duman kontrol sistemleri periyodik kontrolü yok
+      suggest: duman kontrol sistemleri için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: duman kontrol sistemleri standarda/şarta uygun değil
+      suggest: duman kontrol sistemleri ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: duman kontrol sistemleri uygunsuz konumda
+      suggest: duman kontrol sistemleri görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: dsardan_hava_emisine_alglayc
+    name: dışardan hava emişine algılayıcı
+    synonyms:
+    - dışardan hava emişine algılayıcı
+    must_terms:
+    - dışardan
+    - hava
+    - emişine
+    - algılayıcı
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: dışardan hava emişine algılayıcı yok
+      suggest: dışardan hava emişine algılayıcı kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: dışardan hava emişine algılayıcı periyodik kontrolü yok
+      suggest: dışardan hava emişine algılayıcı için periyodik kontrol/test planı
+        oluşturulmalı ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: dışardan hava emişine algılayıcı standarda/şarta uygun değil
+      suggest: dışardan hava emişine algılayıcı ilgili standart/şartlara uygun hale
+        getirilmelidir.
+    - id: uygunsuz_konum
+      title: dışardan hava emişine algılayıcı uygunsuz konumda
+      suggest: dışardan hava emişine algılayıcı görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+  - id: ikmal_istasyonlarndaki_tanklar_yeraltnda
+    name: ikmal istasyonlarındaki tanklar yeraltında
+    synonyms:
+    - ikmal istasyonlarındaki tanklar yeraltında
+    must_terms:
+    - ikmal
+    - istasyonlarındaki
+    - tanklar
+    - yeraltında
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: ikmal istasyonlarındaki tanklar yeraltında yok
+      suggest: ikmal istasyonlarındaki tanklar yeraltında kurulmalı/sağlanmalı ve
+        uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: ikmal istasyonlarındaki tanklar yeraltında periyodik kontrolü yok
+      suggest: ikmal istasyonlarındaki tanklar yeraltında için periyodik kontrol/test
+        planı oluşturulmalı ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: ikmal istasyonlarındaki tanklar yeraltında standarda/şarta uygun değil
+      suggest: ikmal istasyonlarındaki tanklar yeraltında ilgili standart/şartlara
+        uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: ikmal istasyonlarındaki tanklar yeraltında uygunsuz konumda
+      suggest: ikmal istasyonlarındaki tanklar yeraltında görünürlük/erişilebilirlik
+        ve mevzuat gerekliliklerine uygun konumlandırılmalıdır.
+- id: acil_durum
+  name: Acil Durum
+  factors:
+  - id: acil_isaretleme
+    name: Uyarı levhaları ve işaretleme
+    synonyms:
+    - uyarı levhası
+    - güvenlik işareti
+    - işaretleme
+    - işaretlemeler
+    - işaretler
+    - işaretleme sistemi
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Uyarı levhaları/işaretleme yok
+      suggest: İlgili alanlar Güvenlik ve Sağlık İşaretleri Yönetmeliğine uygun şekilde
+        işaretlenmelidir.
+    - id: uygunsuz_konum
+      title: İşaretler uygunsuz konumda
+      suggest: Görünürlük ve erişilebilirlik için konumlandırma talimatına göre yeniden
+        yerleştirilmelidir.
+    - id: periyodik_kontrol_yok
+      title: İşaretlerin periyodik kontrolü yok
+      suggest: Bozulma/hasar için periyodik kontrol ve yenileme planı oluşturulmalıdır.
+  - id: acil_alarm
+    name: Alarm ve uyarı sistemi
+    synonyms:
+    - alarm sistemi
+    - ikaz sistemi
+    - sesli ve görsel uyarı
+    - sesli uyarı
+    - görsel uyarı
+    - alarm ve uyarı
+    base_risk:
+      severity: 4
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Alarm/uyarı sistemi yok
+      suggest: Riskli alanlarda sesli/görsel alarm sistemi kurulmalı ve düzenli test
+        edilmelidir.
+    - id: periyodik_kontrol_yok
+      title: Alarm testleri yapılmıyor
+      suggest: Aylık işlev testleri yapılarak sonuçları kayıt altına alınmalıdır.
+  - id: acil_tahliye_sayim
+    name: Tahliye sonrası sayım
+    synonyms:
+    - tahliye sonrası sayım
+    - tahliye sayımı
+    - nüfus sayımı (tahliye)
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Tahliye sonrası sayım yapılmıyor
+      suggest: Tahliye sonrası çalışan sayımı prosedürü oluşturulmalı ve tatbikatlarda
+        uygulanmalıdır.
+  - id: acil_tatbikat
+    name: Acil durum tatbikatı
+    synonyms:
+    - tatbikat
+    - acil durum tatbikatı
+    - yangın tatbikatı
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: periyodik_kontrol_yok
+      title: Tatbikat periyodu/uygulaması yok
+      suggest: Belirlenen periyotlarda tatbikat yapılmalı, denetlenmeli ve kayıtları
+        tutulmalıdır.
+  - id: acil_plan_bilgilendirme
+    name: Acil durum planı bilgilendirme
+    synonyms:
+    - acil durum planı bilgilendirme
+    - acil durum planları hakkında bilgilendirme
+    base_risk:
+      severity: 2
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Acil durum planı bilgilendirmesi yok
+      suggest: İşe yeni alınanlar ve geçici çalışanlar acil durum planları hakkında
+        bilgilendirilmelidir.
+  - id: acil_ekipler
+    name: Acil durum ekipleri/destek elemanları
+    synonyms:
+    - acil durum ekibi
+    - destek elemanları
+    - acil ekip
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Acil durum ekipleri oluşturulmamış
+      suggest: Yönetmeliğe uygun sayıda ekip/destek elemanı görevlendirilmeli ve eğitilmelidir.
+    - id: yetersiz_sayi
+      title: Ekip/destek elemanı sayısı yetersiz
+      suggest: Vardiya ve kişi sayılarına göre yeterlilik sağlanmalıdır.
+  - id: acil_cks_kaps_isaretlemesi
+    name: acil çıkış kapısı işaretlemesi
+    synonyms:
+    - acil çıkış kapısı işaretlemesi
+    must_terms:
+    - acil
+    - çıkış
+    - kapısı
+    - işaretlemesi
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: acil çıkış kapısı işaretlemesi yok
+      suggest: acil çıkış kapısı işaretlemesi kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: acil çıkış kapısı işaretlemesi periyodik kontrolü yok
+      suggest: acil çıkış kapısı işaretlemesi için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: acil çıkış kapısı işaretlemesi standarda/şarta uygun değil
+      suggest: acil çıkış kapısı işaretlemesi ilgili standart/şartlara uygun hale
+        getirilmelidir.
+    - id: uygunsuz_konum
+      title: acil çıkış kapısı işaretlemesi uygunsuz konumda
+      suggest: acil çıkış kapısı işaretlemesi görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+  - id: bulunmas_gereken_tesisat
+    name: bulunması gereken tesisat
+    synonyms:
+    - bulunması gereken tesisat
+    must_terms:
+    - bulunması
+    - gereken
+    - tesisat
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: bulunması gereken tesisat yok
+      suggest: bulunması gereken tesisat kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: bulunması gereken tesisat periyodik kontrolü yok
+      suggest: bulunması gereken tesisat için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: bulunması gereken tesisat standarda/şarta uygun değil
+      suggest: bulunması gereken tesisat ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: bulunması gereken tesisat uygunsuz konumda
+      suggest: bulunması gereken tesisat görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: tesisatlarda_isletme_basnc_gorunecek
+    name: tesisatlarda işletme basıncı görünecek
+    synonyms:
+    - tesisatlarda işletme basıncı görünecek
+    must_terms:
+    - tesisatlarda
+    - işletme
+    - basıncı
+    - görünecek
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: tesisatlarda işletme basıncı görünecek yok
+      suggest: tesisatlarda işletme basıncı görünecek kurulmalı/sağlanmalı ve uygun
+        konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: tesisatlarda işletme basıncı görünecek periyodik kontrolü yok
+      suggest: tesisatlarda işletme basıncı görünecek için periyodik kontrol/test
+        planı oluşturulmalı ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: tesisatlarda işletme basıncı görünecek standarda/şarta uygun değil
+      suggest: tesisatlarda işletme basıncı görünecek ilgili standart/şartlara uygun
+        hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: tesisatlarda işletme basıncı görünecek uygunsuz konumda
+      suggest: tesisatlarda işletme basıncı görünecek görünürlük/erişilebilirlik ve
+        mevzuat gerekliliklerine uygun konumlandırılmalıdır.
+  - id: arzay_bildiren_sistem
+    name: arızayı bildiren sistem
+    synonyms:
+    - arızayı bildiren sistem
+    must_terms:
+    - arızayı
+    - bildiren
+    - sistem
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: arızayı bildiren sistem yok
+      suggest: arızayı bildiren sistem kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: arızayı bildiren sistem periyodik kontrolü yok
+      suggest: arızayı bildiren sistem için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: arızayı bildiren sistem standarda/şarta uygun değil
+      suggest: arızayı bildiren sistem ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: arızayı bildiren sistem uygunsuz konumda
+      suggest: arızayı bildiren sistem görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: adet_manometre
+    name: adet manometre
+    synonyms:
+    - adet manometre
+    must_terms:
+    - adet
+    - manometre
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: adet manometre yok
+      suggest: adet manometre kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: adet manometre periyodik kontrolü yok
+      suggest: adet manometre için periyodik kontrol/test planı oluşturulmalı ve kayıt
+        altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: adet manometre standarda/şarta uygun değil
+      suggest: adet manometre ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: adet manometre uygunsuz konumda
+      suggest: adet manometre görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: edilemez_duvarlardan_uzaklkta
+    name: edilemez duvarlardan uzaklıkta
+    synonyms:
+    - edilemez duvarlardan uzaklıkta
+    must_terms:
+    - edilemez
+    - duvarlardan
+    - uzaklıkta
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: edilemez duvarlardan uzaklıkta yok
+      suggest: edilemez duvarlardan uzaklıkta kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: edilemez duvarlardan uzaklıkta periyodik kontrolü yok
+      suggest: edilemez duvarlardan uzaklıkta için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: edilemez duvarlardan uzaklıkta standarda/şarta uygun değil
+      suggest: edilemez duvarlardan uzaklıkta ilgili standart/şartlara uygun hale
+        getirilmelidir.
+    - id: uygunsuz_konum
+      title: edilemez duvarlardan uzaklıkta uygunsuz konumda
+      suggest: edilemez duvarlardan uzaklıkta görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+  - id: armaturler_tesisat_antigron
+    name: armatürler tesisat antigron
+    synonyms:
+    - armatürler tesisat antigron
+    must_terms:
+    - armatürler
+    - tesisat
+    - antigron
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: armatürler tesisat antigron yok
+      suggest: armatürler tesisat antigron kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: armatürler tesisat antigron periyodik kontrolü yok
+      suggest: armatürler tesisat antigron için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: armatürler tesisat antigron standarda/şarta uygun değil
+      suggest: armatürler tesisat antigron ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: armatürler tesisat antigron uygunsuz konumda
+      suggest: armatürler tesisat antigron görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: arasnda_yeterli_mesafe
+    name: arasında yeterli mesafe
+    synonyms:
+    - arasında yeterli mesafe
+    must_terms:
+    - arasında
+    - yeterli
+    - mesafe
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: arasında yeterli mesafe yok
+      suggest: arasında yeterli mesafe kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: arasında yeterli mesafe periyodik kontrolü yok
+      suggest: arasında yeterli mesafe için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: arasında yeterli mesafe standarda/şarta uygun değil
+      suggest: arasında yeterli mesafe ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: arasında yeterli mesafe uygunsuz konumda
+      suggest: arasında yeterli mesafe görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: rolesi_artk_akm_anahtar
+    name: rölesi artık akım anahtarı
+    synonyms:
+    - rölesi artık akım anahtarı
+    must_terms:
+    - rölesi
+    - artık
+    - akım
+    - anahtarı
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: rölesi artık akım anahtarı yok
+      suggest: rölesi artık akım anahtarı kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: rölesi artık akım anahtarı periyodik kontrolü yok
+      suggest: rölesi artık akım anahtarı için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: rölesi artık akım anahtarı standarda/şarta uygun değil
+      suggest: rölesi artık akım anahtarı ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: rölesi artık akım anahtarı uygunsuz konumda
+      suggest: rölesi artık akım anahtarı görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: yardm_malzeme_ekipman
+    name: yardım malzeme ekipmanı
+    synonyms:
+    - yardım malzeme ekipmanı
+    must_terms:
+    - yardım
+    - malzeme
+    - ekipmanı
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: yardım malzeme ekipmanı yok
+      suggest: yardım malzeme ekipmanı kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: yardım malzeme ekipmanı periyodik kontrolü yok
+      suggest: yardım malzeme ekipmanı için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: yardım malzeme ekipmanı standarda/şarta uygun değil
+      suggest: yardım malzeme ekipmanı ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: yardım malzeme ekipmanı uygunsuz konumda
+      suggest: yardım malzeme ekipmanı görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: yerustu_hat_kesme_vanalar
+    name: yerüstü hat kesme vanaları
+    synonyms:
+    - yerüstü hat kesme vanaları
+    must_terms:
+    - yerüstü
+    - hat
+    - kesme
+    - vanaları
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: yerüstü hat kesme vanaları yok
+      suggest: yerüstü hat kesme vanaları kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: yerüstü hat kesme vanaları periyodik kontrolü yok
+      suggest: yerüstü hat kesme vanaları için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: yerüstü hat kesme vanaları standarda/şarta uygun değil
+      suggest: yerüstü hat kesme vanaları ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: yerüstü hat kesme vanaları uygunsuz konumda
+      suggest: yerüstü hat kesme vanaları görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: sistemde_cek_valf
+    name: sistemde çek valf
+    synonyms:
+    - sistemde çek valf
+    must_terms:
+    - sistemde
+    - çek
+    - valf
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: sistemde çek valf yok
+      suggest: sistemde çek valf kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: sistemde çek valf periyodik kontrolü yok
+      suggest: sistemde çek valf için periyodik kontrol/test planı oluşturulmalı ve
+        kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: sistemde çek valf standarda/şarta uygun değil
+      suggest: sistemde çek valf ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: sistemde çek valf uygunsuz konumda
+      suggest: sistemde çek valf görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: ekipmannda_acil_durdurma_sistemi
+    name: ekipmanında acil durdurma sistemi
+    synonyms:
+    - ekipmanında acil durdurma sistemi
+    must_terms:
+    - ekipmanında
+    - acil
+    - durdurma
+    - sistemi
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: ekipmanında acil durdurma sistemi yok
+      suggest: ekipmanında acil durdurma sistemi kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: ekipmanında acil durdurma sistemi periyodik kontrolü yok
+      suggest: ekipmanında acil durdurma sistemi için periyodik kontrol/test planı
+        oluşturulmalı ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: ekipmanında acil durdurma sistemi standarda/şarta uygun değil
+      suggest: ekipmanında acil durdurma sistemi ilgili standart/şartlara uygun hale
+        getirilmelidir.
+    - id: uygunsuz_konum
+      title: ekipmanında acil durdurma sistemi uygunsuz konumda
+      suggest: ekipmanında acil durdurma sistemi görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+  - id: dusmeyi_onleyici_sistem
+    name: düşmeyi önleyici sistem
+    synonyms:
+    - düşmeyi önleyici sistem
+    must_terms:
+    - düşmeyi
+    - önleyici
+    - sistem
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: düşmeyi önleyici sistem yok
+      suggest: düşmeyi önleyici sistem kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: düşmeyi önleyici sistem periyodik kontrolü yok
+      suggest: düşmeyi önleyici sistem için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: düşmeyi önleyici sistem standarda/şarta uygun değil
+      suggest: düşmeyi önleyici sistem ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: düşmeyi önleyici sistem uygunsuz konumda
+      suggest: düşmeyi önleyici sistem görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: acil_aydnlatma_sistemi
+    name: acil aydınlatma sistemi
+    synonyms:
+    - acil aydınlatma sistemi
+    must_terms:
+    - acil
+    - aydınlatma
+    - sistemi
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: acil aydınlatma sistemi yok
+      suggest: acil aydınlatma sistemi kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: acil aydınlatma sistemi periyodik kontrolü yok
+      suggest: acil aydınlatma sistemi için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: acil aydınlatma sistemi standarda/şarta uygun değil
+      suggest: acil aydınlatma sistemi ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: acil aydınlatma sistemi uygunsuz konumda
+      suggest: acil aydınlatma sistemi görünürlük/erişilebilirlik ve mevzuat gerekliliklerine
+        uygun konumlandırılmalıdır.
+  - id: talimatlar_ekipmanyla_beraber
+    name: talimatlar ekipmanıyla beraber
+    synonyms:
+    - talimatlar ekipmanıyla beraber
+    must_terms:
+    - talimatlar
+    - ekipmanıyla
+    - beraber
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: talimatlar ekipmanıyla beraber yok
+      suggest: talimatlar ekipmanıyla beraber kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: talimatlar ekipmanıyla beraber periyodik kontrolü yok
+      suggest: talimatlar ekipmanıyla beraber için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: talimatlar ekipmanıyla beraber standarda/şarta uygun değil
+      suggest: talimatlar ekipmanıyla beraber ilgili standart/şartlara uygun hale
+        getirilmelidir.
+    - id: uygunsuz_konum
+      title: talimatlar ekipmanıyla beraber uygunsuz konumda
+      suggest: talimatlar ekipmanıyla beraber görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+  - id: eden_dusmeyi_onleyici_sistem
+    name: eden düşmeyi önleyici sistem
+    synonyms:
+    - eden düşmeyi önleyici sistem
+    must_terms:
+    - eden
+    - düşmeyi
+    - önleyici
+    - sistem
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: eden düşmeyi önleyici sistem yok
+      suggest: eden düşmeyi önleyici sistem kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: eden düşmeyi önleyici sistem periyodik kontrolü yok
+      suggest: eden düşmeyi önleyici sistem için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: eden düşmeyi önleyici sistem standarda/şarta uygun değil
+      suggest: eden düşmeyi önleyici sistem ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: eden düşmeyi önleyici sistem uygunsuz konumda
+      suggest: eden düşmeyi önleyici sistem görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+  - id: bagl_acil_aydnlatma_sistemi
+    name: bağlı acil aydınlatma sistemi
+    synonyms:
+    - bağlı acil aydınlatma sistemi
+    must_terms:
+    - bağlı
+    - acil
+    - aydınlatma
+    - sistemi
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: bağlı acil aydınlatma sistemi yok
+      suggest: bağlı acil aydınlatma sistemi kurulmalı/sağlanmalı ve uygun konumda
+        bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: bağlı acil aydınlatma sistemi periyodik kontrolü yok
+      suggest: bağlı acil aydınlatma sistemi için periyodik kontrol/test planı oluşturulmalı
+        ve kayıt altına alınmalıdır.
+    - id: standard_uygunsuz
+      title: bağlı acil aydınlatma sistemi standarda/şarta uygun değil
+      suggest: bağlı acil aydınlatma sistemi ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: bağlı acil aydınlatma sistemi uygunsuz konumda
+      suggest: bağlı acil aydınlatma sistemi görünürlük/erişilebilirlik ve mevzuat
+        gerekliliklerine uygun konumlandırılmalıdır.
+- id: hijyen
+  name: Hijyen ve Tesisler
+  factors:
+  - id: hijyen_dus
+    name: Duş imkanı
+    synonyms:
+    - duş
+    - duş imkanı
+    - duş alanı
+    base_risk:
+      severity: 2
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Duş imkanı yok
+      suggest: Tozlu işler için uygun duş ve yıkanma alanı tesis edilmelidir.
+  - id: hijyen_yikama
+    name: El/yüz yıkama yeri
+    synonyms:
+    - lavabo
+    - yıkama yeri
+    - el ve yüz yıkama
+    base_risk:
+      severity: 2
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: El/yüz yıkama yeri yok
+      suggest: Yeterli sayıda el/yüz yıkama noktası sağlanmalıdır.
+    - id: yetersiz_sayi
+      title: Yıkama yeri yetersiz
+      suggest: Kullanıcı yoğunluğuna göre ilave lavabo kurulmalıdır.
+  - id: hijyen_dolap
+    name: Ayrı elbise dolapları
+    synonyms:
+    - elbiseler için ayrı dolap
+    - ayrı elbise dolapları
+    - çift gözlü dolap
+    base_risk:
+      severity: 2
+      likelihood: 2
+    durum_templates:
+    - id: yok
+      title: Ayrı elbise dolapları yok
+      suggest: Günlük kıyafetlerle KKD/iş giysisinin ayrı dolaplarda saklanması sağlanmalıdır.
+  - id: hijyen_tuvalet_tm
+    name: Tuvalet ve temizlik malzemesi
+    synonyms:
+    - temizlik malzemesi
+    - tuvalet malzemesi
+    - sabun
+    - kâğıt havlu
+    base_risk:
+      severity: 2
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Temizlik malzemesi yok
+      suggest: Sabun, kâğıt havlu vb. sürekli temin edilmelidir.
+- id: kimyasal_asbest
+  name: Kimyasallar / Asbest
+  factors:
+  - id: asbest_olcum
+    name: Asbest konsantrasyonu ölçümü
+    synonyms:
+    - asbest ölçümü
+    - lif sayımı
+    - asbest konsantrasyonu
+    base_risk:
+      severity: 5
+      likelihood: 3
+    durum_templates:
+    - id: periyodik_kontrol_yok
+      title: Asbest ölçümü yapılmıyor
+      suggest: Ortam ölçümleri planına göre düzenli lif sayımı yapılmalı, kayıt altına
+        alınmalıdır.
+  - id: asbest_lab
+    name: Asbest numune analizi (akredite lab)
+    synonyms:
+    - akredite laboratuvar
+    - yetkilendirilmiş laboratuvar
+    - akredite ve yetkilendirilmiş laboratuvar
+    base_risk:
+      severity: 4
+      likelihood: 3
+    durum_templates:
+    - id: standard_uygunsuz
+      title: Analiz akredite/ yetkili laboratuvarda değil
+      suggest: Numune analizleri akredite ve yetkilendirilmiş laboratuvarlarda yapılmalıdır.
+  - id: msds_erisim
+    name: MSDS erişimi
+    synonyms:
+    - MSDS
+    - SDS
+    - malzeme güvenlik bilgi formu
+    - güvenlik bilgi formu
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: MSDS/SDS erişimi yok
+      suggest: Kullanılan kimyasalların güncel MSDS/SDS’leri temin edilmeli ve çalışanların
+        erişimine sunulmalıdır.
+- id: poe
+  name: Patlayıcı Ortam
+  factors:
+  - id: hot_work_permit
+    name: Çalışma izin sistemi
+    synonyms:
+    - permit to work
+    - izinli çalışma
+    - çalışma izin sistemi
+    base_risk:
+      severity: 4
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Çalışma izin sistemi yok
+      suggest: Tehlikeli işler için yazılı izin sistemi kurulmalı ve uygulanmalıdır.
+  - id: written_procedures
+    name: Yazılı talimatlar
+    synonyms:
+    - yazılı prosedür
+    - talimat
+    - yazılı talimat
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: Yazılı talimat yok
+      suggest: Tehlikeli yerlerdeki çalışmalar yazılı talimata bağlanmalı ve ilan
+        edilmelidir.
+- id: iskele
+  name: İskele/Çalışma Platformları
+  factors:
+  - id: iskele
+    name: iskele
+    synonyms:
+    - iskele
+    must_terms:
+    - iskele
+    base_risk:
+      severity: 3
+      likelihood: 3
+    durum_templates:
+    - id: yok
+      title: iskele yok
+      suggest: iskele kurulmalı/sağlanmalı ve uygun konumda bulundurulmalıdır.
+    - id: periyodik_kontrol_yok
+      title: iskele periyodik kontrolü yok
+      suggest: iskele için periyodik kontrol/test planı oluşturulmalı ve kayıt altına
+        alınmalıdır.
+    - id: standard_uygunsuz
+      title: iskele standarda/şarta uygun değil
+      suggest: iskele ilgili standart/şartlara uygun hale getirilmelidir.
+    - id: uygunsuz_konum
+      title: iskele uygunsuz konumda
+      suggest: iskele görünürlük/erişilebilirlik ve mevzuat gerekliliklerine uygun
+        konumlandırılmalıdır.

@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+numpy
+pymysql
+python-dotenv
+faiss-cpu
+scikit-learn
+REQ
+pdfminer.six
+rapidfuzz
+pyyaml
+tqdm
+sentence-transformers

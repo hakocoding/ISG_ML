@@ -1,0 +1,44 @@
+- kind: "Yangın"
+  factor: "Yangın Tüpü"
+  triggers: ["yangın söndürücü", "yangın tüp"]
+  currents:
+    - name: "Periyodik bakımı geçmiş"
+      cues: ["periyodik bakım", "yıllık kontrol", "servis süresi", "bakım periyodu"]
+      severity: 3
+      possibility: 3
+      risk: "Yangın durumunda fonksiyonunu yerine getirememe; can ve maddi kayıp."
+      suggestion: "Yangın söndürücülerinin periyodik bakımı yapılmalıdır."
+    - name: "Uygun yerde değil"
+      cues: ["erişilebilir", "kolay ulaşılabilir", "askı yüksekliği", "engel olmamalı"]
+      severity: 3
+      possibility: 3
+      risk: "Yangın anında ulaşamama."
+      suggestion: "Söndürücüler duvara asılmalı, erişilebilir olmalıdır."
+
+- kind: "Kişisel Koruyucu Donanım"
+  factor: "Genel Durum"
+  triggers: ["kkd", "kişisel koruyucu", "baret", "gözlük", "kulaklık", "eldiven"]
+  currents:
+    - name: "Yetersiz"
+      cues: ["yetersiz", "eksik", "sağlanmamış", "uygun değil"]
+      severity: 4
+      possibility: 4
+      risk: "Yetersiz KKD nedeniyle yaralanma/sağlık riski."  
+      suggestion: "Gerekli KKD sağlanmalı ve düzenli denetlenmelidir."
+
+- kind: "İş Sağlığı ve Güvenliği Eğitimi"
+  factor: "Eğitim Durumu"
+  triggers: ["eğitim", "bilgilendirme", "talimat"]
+  currents:
+    - name: "Eğitim yok"
+      cues: ["eğitim yok", "hiç eğitim", "eğitim almamış"]
+      severity: 4
+      possibility: 4
+      risk: "Çalışanlar güvenlik konusunda yetersiz bilgiye sahip."
+      suggestion: "İSG eğitimleri düzenlenmelidir."
+    - name: "Eğitim almış ama güncel değil"
+      cues: ["güncel değil", "yenilenmeli", "süresi dolmuş"]
+      severity: 3
+      possibility: 3
+      risk: "Güncel olmayan eğitim nedeniyle risk artabilir."
+      suggestion: "İSG eğitimleri periyodik olarak güncellenmelidir."
